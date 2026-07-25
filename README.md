@@ -23,6 +23,14 @@ The project covers:
 
 ---
 
+## 🏗️ Architecture Diagram
+
+![Kubernetes Architecture](architecture/kubernetes-pod-architecture.png)
+
+This diagram shows the complete request flow from the developer machine to the running Nginx application inside the Minikube Kubernetes cluster.
+
+---
+
 ## 🛠️ Technologies Used
 
 - Kubernetes
